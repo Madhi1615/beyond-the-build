@@ -1,0 +1,14 @@
+title: Beyond the Build
+description: Practical thinking on AI, technology, entrepreneurship, leadership and impact.
+author: Madhiyazhagan
+url: https://madhi1615.github.io
+baseurl: /beyond-the-build
+markdown: kramdown
+permalink: /articles/:title/
+timezone: Europe/Berlin
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - PUBLISHING.md
+  - EDITORIAL.md
+  - templates

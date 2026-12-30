@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="article">
+  <a class="back" href="{{ '/' | relative_url }}">← All articles &amp; resources</a>
+  <header class="article-header">
+    {% if page.category %}<p class="eyebrow">{{ page.category }}</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    <p class="dek">{{ page.subtitle }}</p>
+    <div class="byline">Madhiyazhagan{% if page.date %}<span>·</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time>{% endif %}</div>
+  </header>
+  <div class="prose">{{ content | replace: '../resources/distribution-playbook.md', '../../resources/distribution-playbook.html' | replace: '../resources/channel-experiments.csv', '../../resources/channel-experiments.csv' }}</div>
+  <aside class="article-end">
+    <h2>Found this useful?</h2>
+    <p>Star the knowledge repository to bookmark the project, or open an issue to share feedback and ideas.</p>
+    <a class="primary" href="https://github.com/Madhi1615/beyond-the-build">☆ Visit GitHub</a>
+  </aside>
+</article>

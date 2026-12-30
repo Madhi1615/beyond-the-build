@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell nav">
+      <a class="brand" href="{{ '/' | relative_url }}">Beyond<span> the Build</span><span class="dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/#articles' | relative_url }}">Articles</a>
+        <a href="{{ '/#resources' | relative_url }}">Resources</a>
+        <a class="star" href="https://github.com/Madhi1615/beyond-the-build">☆ Star on GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">{{ content }}</main>
+  <footer class="footer shell">
+    <div><strong>Beyond the Build.</strong><p>By Madhiyazhagan · AI, technology, entrepreneurship and impact.</p></div>
+    <a href="https://github.com/Madhi1615/beyond-the-build">Source, contributions &amp; feedback on GitHub ↗</a>
+  </footer>
+</body>
+</html>

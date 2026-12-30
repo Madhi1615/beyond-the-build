@@ -1,0 +1,33 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <p class="eyebrow">Independent publication by Madhiyazhagan</p>
+  <h1>Ideas are only the beginning<span class="dot">.</span></h1>
+  <p class="lede">Practical thinking on AI, technology, entrepreneurship, leadership and turning innovation into meaningful outcomes.</p>
+  <a class="primary" href="#articles">Explore articles ↓</a>
+  <a class="secondary" href="https://github.com/Madhi1615/beyond-the-build">Follow the repository ↗</a>
+</section>
+<section id="articles" class="section">
+  <div class="section-heading"><h2>Latest articles</h2><span>{{ site.posts.size }} published</span></div>
+  {% for post in site.posts %}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    <div class="post-meta">{{ post.category }} <span>·</span> {{ post.date | date: "%d %b %Y" }}</div>
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.subtitle }}</p>
+    <span class="read">Read article →</span>
+  </a>
+  {% endfor %}
+</section>
+<section id="resources" class="section">
+  <div class="section-heading"><h2>Put the ideas to work</h2></div>
+  <div class="resource-grid">
+    <a class="resource" href="{{ '/resources/distribution-playbook.html' | relative_url }}"><span class="eyebrow">Worksheet</span><h3>90-day distribution playbook</h3><p>Validate your customer, pick channels and plan your first experiments.</p><span class="read">Open playbook →</span></a>
+    <a class="resource" href="{{ '/resources/channel-experiments.csv' | relative_url }}" download><span class="eyebrow">CSV template</span><h3>Channel experiment tracker</h3><p>Track spending, activation, conversion and decisions in a spreadsheet.</p><span class="read">Download CSV ↓</span></a>
+  </div>
+</section>
+<section class="section follow">
+  <h2>Keep learning. Keep building.</h2><p>Star the repository to bookmark these resources, or Watch it on GitHub to follow updates. Have a suggestion? Open an issue.</p>
+  <a class="primary" href="https://github.com/Madhi1615/beyond-the-build">☆ Explore on GitHub</a>
+</section>
